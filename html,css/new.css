@@ -1,0 +1,5 @@
+.navbar-brand img {
+  border: solid blue;
+  border-radius: 30%;
+}
+.navbar-brand:hover {height:40px;}
